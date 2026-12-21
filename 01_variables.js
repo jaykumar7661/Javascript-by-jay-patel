@@ -1,0 +1,18 @@
+const accountId = 7661
+let accountEmail = "jay@patel.com"
+var accountPassword ="7661"
+accountCity = "surat"
+
+//accountId = 2// not allowed
+accountEmail = "mahi@.com"
+accountPassword = "4561"
+accountCity = "ankleswer"
+let accountState ;
+
+console.log(accountId);
+/*
+prefer not to use var
+because of issue in block scope and function scope 
+
+*/
+ console.table([accountId,accountEmail,accountPassword,accountCity,accountState])
