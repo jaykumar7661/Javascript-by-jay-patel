@@ -7,7 +7,7 @@ accountCity = "surat"
 accountEmail = "mahi@.com"
 accountPassword = "4561"
 accountCity = "ankleswer"
-let accountState ;
+let accountState = "Gujarat"
 
 console.log(accountId);
 /*
