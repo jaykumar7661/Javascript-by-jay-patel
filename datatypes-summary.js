@@ -31,3 +31,28 @@ const myFunction=function(){
 console.log(typeof heros)
 // 11.4.3 therory on ec39
 // https://262.ecma-international.org/5.1/#sec-11.4.3
+
+
+
+
+
+// +++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+// Stack , (Primitive), Heap (Non-Primitive)
+
+let myYoutubename = "jaypateldotcom"
+let anotherName = myYoutubename
+anotherName = "jaybhai"
+console.log(myYoutubename)
+console.log(anotherName)
+
+let userOne = {
+    email: "user@google.com",
+    upi:"user@ybl"
+}
+
+let userTwo = userOne
+userTwo.email = "jaygoogle.com"
+
+console.log(userOne.email)
+console.log(userTwo.email)
