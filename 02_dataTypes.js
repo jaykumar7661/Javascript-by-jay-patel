@@ -11,7 +11,7 @@ let isLoggedIn =false
 
 
 //number => 2 to power 53
-//bigint
+//bigint for tranding 
 // string =>""
 //boolean => true/false
 //null => standalone value
@@ -20,5 +20,5 @@ let isLoggedIn =false
 
 // object
 
-console.log(typeof undefined); // undefined
+console.log(typeof name); // undefined
 console.log(typeof null); // object

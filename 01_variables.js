@@ -12,7 +12,7 @@ let accountState = "Gujarat"
 console.log(accountId);
 /*
 prefer not to use var
-because of issue in block scope and function scope 
+because of issue in block scope and function scope  is chhe te bhai 
 
 */
  console.table([accountId,accountEmail,accountPassword,accountCity,accountState])
