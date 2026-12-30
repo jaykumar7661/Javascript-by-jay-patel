@@ -26,7 +26,7 @@ console.log(anotherString)
 const newStringOne = "  jay  "
 console.log(newStringOne)
 console.log(newStringOne.trim())
-
+// koi pan vastu ne replace karva !
 const url = "https://jay.com/jay%20patel"
 console.log(url.replace('%20','-'))
 
